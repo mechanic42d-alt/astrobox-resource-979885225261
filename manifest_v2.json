@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "灰色数字层叠，黑色投影沿着笔画相接，湖蓝小球沿弧线弹跳，像一幅会动的漫画海报。\n\n上排显示小时，下排显示分钟，时间下方显示月日。亮屏时蓝球循环弹跳，息屏保留时间和月日。",
+    "icon" : "media/icon.png",
+    "id" : "979885225261",
+    "name" : "灰调弹跳",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
